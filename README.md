@@ -4,12 +4,16 @@
 
 ### Full-Stack Developer · Android Developer · Software Engineer
 
-I build **modern, scalable and practical software** across Web, Mobile and Backend.
+Building **modern web, mobile and backend solutions** with a focus on clean architecture, scalability and real-world impact.
 
 <br/>
 
-<a href="https://github.com/alexchaudhary"><img src="https://img.shields.io/badge/GitHub-Alex%20Chaudhary-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-<a href="https://github.com/alexchaudhary?tab=repositories"><img src="https://img.shields.io/badge/Projects-Explore-2F81F7?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://github.com/alexchaudhary">
+<img src="https://img.shields.io/badge/GitHub-Alex%20Chaudhary-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://github.com/alexchaudhary?tab=repositories">
+<img src="https://img.shields.io/badge/Projects-Explore-0969DA?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
 </div>
 
@@ -17,26 +21,40 @@ I build **modern, scalable and practical software** across Web, Mobile and Backe
 
 ## 👨‍💻 About Me
 
-I'm a software developer who enjoys building **real-world products and solving engineering problems**.
+I'm a software developer who enjoys turning ideas into **useful, maintainable and scalable products**.
 
-My interests span:
+I work across the stack, from user interfaces and mobile applications to APIs, databases and system architecture.
 
-- 🌐 Full-Stack Web Development
-- 📱 Android Development
-- ⚙️ Backend & API Development
-- 🔗 Blockchain & Distributed Systems
-- 🚀 SaaS & Event-Driven Architecture
-- 🧪 Automation & Web Scraping
+### What I work with
 
-I care about writing software that is **clean, maintainable and useful**.
+🌐 **Full-Stack Web Development**  
+📱 **Android Development**  
+⚙️ **Backend & API Development**  
+🚀 **SaaS & Event-Driven Systems**  
+🔗 **Blockchain & Distributed Systems**  
+🧪 **Automation & Web Scraping**
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Technology Stack
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=typescript,javascript,python,kotlin,java,react,nextjs,nodejs,express,mongodb,postgres,tailwind,android,docker,git,github,linux" />
+### Languages
+
+<img src="https://skillicons.dev/icons?i=typescript,javascript,python,kotlin,java" />
+
+<br/><br/>
+
+### Web & Mobile
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,android" />
+
+<br/><br/>
+
+### Backend & Infrastructure
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,appwrite,docker,git,github,linux" />
 
 </div>
 
@@ -49,25 +67,37 @@ I care about writing software that is **clean, maintainable and useful**.
 
 <td width="50%">
 
-### 📱 WhatsAppTask
+<h3>📱 WhatsAppTask</h3>
 
-WhatsApp-inspired Android messaging application built using modern Android development practices.
+<p>
+A WhatsApp-inspired Android messaging application built with modern Android development practices.
+</p>
 
-**Kotlin · Jetpack Compose · MVVM**
+<p>
+<b>Kotlin · Jetpack Compose · MVVM</b>
+</p>
 
-<a href="https://github.com/alexchaudhary/WhatsAppTask">→ View Project</a>
+<a href="https://github.com/alexchaudhary/WhatsAppTask">
+→ View Project
+</a>
 
 </td>
 
 <td width="50%">
 
-### 🛍️ Sewalink
+<h3>🛍️ Sewalink</h3>
 
+<p>
 A service marketplace platform designed to connect users with available services.
+</p>
 
-**TypeScript**
+<p>
+<b>TypeScript</b>
+</p>
 
-<a href="https://github.com/alexchaudhary/sewalink">→ View Project</a>
+<a href="https://github.com/alexchaudhary/sewalink">
+→ View Project
+</a>
 
 </td>
 
@@ -77,25 +107,37 @@ A service marketplace platform designed to connect users with available services
 
 <td width="50%">
 
-### ⚡ SaaS Starter
+<h3>⚡ SaaS Starter</h3>
 
-A SaaS starter exploring scalable **Event-Driven Architecture** and asynchronous communication.
+<p>
+A SaaS starter exploring scalable event-driven architecture and asynchronous communication.
+</p>
 
-**TypeScript · Event-Driven Architecture**
+<p>
+<b>TypeScript · Event-Driven Architecture</b>
+</p>
 
-<a href="https://github.com/alexchaudhary/saas-starter-app">→ View Project</a>
+<a href="https://github.com/alexchaudhary/saas-starter-app">
+→ View Project
+</a>
 
 </td>
 
 <td width="50%">
 
-### 🔗 Government Tender Blockchain
+<h3>🔗 Government Tender Blockchain</h3>
 
+<p>
 A blockchain-based approach to transparent and secure government tender allocation.
+</p>
 
-**TypeScript · Blockchain**
+<p>
+<b>TypeScript · Blockchain</b>
+</p>
 
-<a href="https://github.com/alexchaudhary/govt-tender-allocation-blockchain">→ View Project</a>
+<a href="https://github.com/alexchaudhary/govt-tender-allocation-blockchain">
+→ View Project
+</a>
 
 </td>
 
@@ -104,32 +146,54 @@ A blockchain-based approach to transparent and secure government tender allocati
 
 ---
 
-
-
-# 📈 Contribution Activity
+# 🧠 Engineering Interests
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=alexchaudhary&theme=github-compact&hide_border=true&area=true" width="100%"/>
+| 🏗️ Architecture | ⚡ Performance | 🔐 Security |
+|:---:|:---:|:---:|
+| Scalable Systems | Efficient Applications | Secure Software |
+
+| 🌐 Full Stack | 📱 Mobile | ☁️ Backend |
+|:---:|:---:|:---:|
+| Modern Web Apps | Android Apps | APIs & Services |
 
 </div>
 
 ---
 
-## 🧩 More Projects
+# 📈 GitHub Activity
 
-| Project | Technology |
-|---|---|
-| [ekantipur-scraper](https://github.com/alexchaudhary/ekantipur-scraper) | Python · Playwright |
-| [mern-real-state](https://github.com/alexchaudhary/mern-real-state) | MERN · Tailwind |
-| [stackoverflow-appwrite](https://github.com/alexchaudhary/stackoverflow-appwrite) | Next.js · Appwrite |
-| [auth-nextjs](https://github.com/alexchaudhary/auth-nextjs) | Next.js · TypeScript |
+<div align="center">
 
-**[→ View all repositories](https://github.com/alexchaudhary?tab=repositories)**
+<a href="https://github.com/alexchaudhary">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=alexchaudhary&theme=github-compact&hide_border=true&area=true" width="100%"/>
+</a>
+
+</div>
 
 ---
 
-## 🎯 Currently Focused On
+# 🧩 More Projects
+
+| Project | Technology | Focus |
+|---|---|---|
+| [ekantipur-scraper](https://github.com/alexchaudhary/ekantipur-scraper) | Python · Playwright | Web Automation |
+| [mern-real-state](https://github.com/alexchaudhary/mern-real-state) | MERN · Tailwind | Real Estate |
+| [stackoverflow-appwrite](https://github.com/alexchaudhary/stackoverflow-appwrite) | Next.js · Appwrite | Web Application |
+| [auth-nextjs](https://github.com/alexchaudhary/auth-nextjs) | Next.js · TypeScript | Authentication |
+
+<div align="center">
+
+<a href="https://github.com/alexchaudhary?tab=repositories">
+<b>→ Explore All Repositories</b>
+</a>
+
+</div>
+
+---
+
+# 🎯 Currently Focused On
 
 <div align="center">
 
@@ -147,11 +211,23 @@ A blockchain-based approach to transparent and secure government tender allocati
 
 ---
 
+# 💡 How I Approach Development
+
+> **Understand → Design → Build → Test → Improve → Ship**
+
+I believe good software is not only about making something work.
+
+It's about building something that is **easy to understand, maintain, improve and scale**.
+
+---
+
 <div align="center">
 
-## 🤝 Let's Connect
+# 🤝 Let's Connect
 
-<a href="https://github.com/alexchaudhary"><img src="https://img.shields.io/badge/GitHub-Alex%20Chaudhary-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://github.com/alexchaudhary">
+<img src="https://img.shields.io/badge/GitHub-Alex%20Chaudhary-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
 <br/><br/>
 
@@ -159,6 +235,10 @@ A blockchain-based approach to transparent and secure government tender allocati
 
 <br/>
 
-### ⭐ Thanks for visiting!
+⭐ **Thanks for visiting my profile!**
+
+<br/><br/>
+
+<sub>Build · Learn · Improve · Ship</sub>
 
 </div>
