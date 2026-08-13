@@ -4,16 +4,12 @@
 
 ### Full-Stack Developer · Android Developer · Software Engineer
 
-Building **modern web, mobile and backend solutions** with a focus on clean architecture, scalability and real-world impact.
+Building modern **Web, Mobile & Backend solutions** with a focus on clean architecture, scalability and real-world impact.
 
 <br/>
 
-<a href="https://github.com/alexchaudhary">
-<img src="https://img.shields.io/badge/GitHub-Alex%20Chaudhary-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-<a href="https://github.com/alexchaudhary?tab=repositories">
-<img src="https://img.shields.io/badge/Projects-Explore-0969DA?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+<a href="https://github.com/alexchaudhary"><img src="https://img.shields.io/badge/GitHub-Alex%20Chaudhary-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://github.com/alexchaudhary?tab=repositories"><img src="https://img.shields.io/badge/Projects-Explore-0969DA?style=for-the-badge&logo=github&logoColor=white"/></a>
 
 </div>
 
@@ -21,40 +17,24 @@ Building **modern web, mobile and backend solutions** with a focus on clean arch
 
 ## 👨‍💻 About Me
 
-I'm a software developer who enjoys turning ideas into **useful, maintainable and scalable products**.
+I'm a software developer focused on turning ideas into **useful, maintainable and scalable products**.
 
-I work across the stack, from user interfaces and mobile applications to APIs, databases and system architecture.
+- 🌐 Full-Stack Web Development
+- 📱 Android Development
+- ⚙️ Backend & API Development
+- 🚀 SaaS & Event-Driven Systems
+- 🔗 Blockchain & Distributed Systems
+- 🧪 Automation & Web Scraping
 
-### What I work with
-
-🌐 **Full-Stack Web Development**  
-📱 **Android Development**  
-⚙️ **Backend & API Development**  
-🚀 **SaaS & Event-Driven Systems**  
-🔗 **Blockchain & Distributed Systems**  
-🧪 **Automation & Web Scraping**
+> I enjoy solving engineering problems and building software that is clean, practical and built to grow.
 
 ---
 
-## 🛠️ Technology Stack
+## 🛠️ Tech Stack
 
 <div align="center">
 
-### Languages
-
-<img src="https://skillicons.dev/icons?i=typescript,javascript,python,kotlin,java" />
-
-<br/><br/>
-
-### Web & Mobile
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,android" />
-
-<br/><br/>
-
-### Backend & Infrastructure
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,appwrite,docker,git,github,linux" />
+<img src="https://skillicons.dev/icons?i=typescript,javascript,python,kotlin,java,react,nextjs,tailwind,android,nodejs,express,mongodb,postgres,appwrite,docker,git,github,linux" />
 
 </div>
 
@@ -64,89 +44,59 @@ I work across the stack, from user interfaces and mobile applications to APIs, d
 
 <table>
 <tr>
-
 <td width="50%">
 
-<h3>📱 WhatsAppTask</h3>
+### 📱 WhatsAppTask
 
-<p>
-A WhatsApp-inspired Android messaging application built with modern Android development practices.
-</p>
+WhatsApp-inspired Android messaging application built with modern Android development practices.
 
-<p>
-<b>Kotlin · Jetpack Compose · MVVM</b>
-</p>
+**Kotlin · Jetpack Compose · MVVM**
 
-<a href="https://github.com/alexchaudhary/WhatsAppTask">
-→ View Project
-</a>
+<a href="https://github.com/alexchaudhary/WhatsAppTask">→ View Project</a>
 
 </td>
-
 <td width="50%">
 
-<h3>🛍️ Sewalink</h3>
+### 🛍️ Sewalink
 
-<p>
-A service marketplace platform designed to connect users with available services.
-</p>
+Service marketplace platform designed to connect users with available services.
 
-<p>
-<b>TypeScript</b>
-</p>
+**TypeScript**
 
-<a href="https://github.com/alexchaudhary/sewalink">
-→ View Project
-</a>
+<a href="https://github.com/alexchaudhary/sewalink">→ View Project</a>
 
 </td>
-
 </tr>
 
 <tr>
-
 <td width="50%">
 
-<h3>⚡ SaaS Starter</h3>
+### ⚡ SaaS Starter
 
-<p>
-A SaaS starter exploring scalable event-driven architecture and asynchronous communication.
-</p>
+SaaS starter exploring scalable event-driven architecture and asynchronous communication.
 
-<p>
-<b>TypeScript · Event-Driven Architecture</b>
-</p>
+**TypeScript · Event-Driven Architecture**
 
-<a href="https://github.com/alexchaudhary/saas-starter-app">
-→ View Project
-</a>
+<a href="https://github.com/alexchaudhary/saas-starter-app">→ View Project</a>
 
 </td>
-
 <td width="50%">
 
-<h3>🔗 Government Tender Blockchain</h3>
+### 🔗 Government Tender Blockchain
 
-<p>
-A blockchain-based approach to transparent and secure government tender allocation.
-</p>
+Blockchain-based approach to transparent and secure government tender allocation.
 
-<p>
-<b>TypeScript · Blockchain</b>
-</p>
+**TypeScript · Blockchain**
 
-<a href="https://github.com/alexchaudhary/govt-tender-allocation-blockchain">
-→ View Project
-</a>
+<a href="https://github.com/alexchaudhary/govt-tender-allocation-blockchain">→ View Project</a>
 
 </td>
-
 </tr>
 </table>
 
 ---
 
-# 🧠 Engineering Interests
+## 🧠 Engineering Focus
 
 <div align="center">
 
@@ -154,7 +104,7 @@ A blockchain-based approach to transparent and secure government tender allocati
 |:---:|:---:|:---:|
 | Scalable Systems | Efficient Applications | Secure Software |
 
-| 🌐 Full Stack | 📱 Mobile | ☁️ Backend |
+| 🌐 Full Stack | 📱 Mobile | ⚙️ Backend |
 |:---:|:---:|:---:|
 | Modern Web Apps | Android Apps | APIs & Services |
 
@@ -162,7 +112,7 @@ A blockchain-based approach to transparent and secure government tender allocati
 
 ---
 
-# 📈 GitHub Activity
+## 📈 GitHub Activity
 
 <div align="center">
 
@@ -174,7 +124,7 @@ A blockchain-based approach to transparent and secure government tender allocati
 
 ---
 
-# 🧩 More Projects
+## 🧩 More Projects
 
 | Project | Technology | Focus |
 |---|---|---|
@@ -193,41 +143,29 @@ A blockchain-based approach to transparent and secure government tender allocati
 
 ---
 
-# 🎯 Currently Focused On
+## 🎯 Currently Focused On
 
 <div align="center">
 
-**Full-Stack Development**  
-↓  
-**Backend & System Design**  
-↓  
-**Scalable Software Architecture**  
-↓  
-**Modern Web & Mobile Applications**  
-↓  
-**Building Real-World Products**
+**Full-Stack Development** · **Backend & System Design** · **Scalable Architecture** · **Web & Mobile Applications**
 
 </div>
 
 ---
 
-# 💡 How I Approach Development
+## 💡 Development Philosophy
 
 > **Understand → Design → Build → Test → Improve → Ship**
 
-I believe good software is not only about making something work.
-
-It's about building something that is **easy to understand, maintain, improve and scale**.
+Good software should not only work — it should be **easy to understand, maintain and scale**.
 
 ---
 
 <div align="center">
 
-# 🤝 Let's Connect
+## 🤝 Let's Connect
 
-<a href="https://github.com/alexchaudhary">
-<img src="https://img.shields.io/badge/GitHub-Alex%20Chaudhary-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+<a href="https://github.com/alexchaudhary"><img src="https://img.shields.io/badge/GitHub-Alex%20Chaudhary-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
 
 <br/><br/>
 
@@ -237,7 +175,7 @@ It's about building something that is **easy to understand, maintain, improve an
 
 ⭐ **Thanks for visiting my profile!**
 
-<br/><br/>
+<br/>
 
 <sub>Build · Learn · Improve · Ship</sub>
 
