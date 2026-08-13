@@ -8,8 +8,13 @@ Building modern **Web, Mobile & Backend solutions** with a focus on clean archit
 
 <br/>
 
-<a href="https://github.com/alexchaudhary"><img src="https://img.shields.io/badge/GitHub-Alex%20Chaudhary-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-<a href="https://github.com/alexchaudhary?tab=repositories"><img src="https://img.shields.io/badge/Projects-Explore-0969DA?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://github.com/alexchaudhary">
+<img src="https://img.shields.io/badge/GitHub-Alex%20Chaudhary-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://github.com/alexchaudhary?tab=repositories">
+<img src="https://img.shields.io/badge/Projects-Explore-0969DA?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
 </div>
 
@@ -44,6 +49,7 @@ I'm a software developer focused on turning ideas into **useful, maintainable an
 
 <table>
 <tr>
+
 <td width="50%">
 
 ### 📱 WhatsAppTask
@@ -52,9 +58,12 @@ WhatsApp-inspired Android messaging application built with modern Android develo
 
 **Kotlin · Jetpack Compose · MVVM**
 
-<a href="https://github.com/alexchaudhary/WhatsAppTask">→ View Project</a>
+<a href="https://github.com/alexchaudhary/WhatsAppTask">
+→ View Project
+</a>
 
 </td>
+
 <td width="50%">
 
 ### 🛍️ Sewalink
@@ -63,34 +72,44 @@ Service marketplace platform designed to connect users with available services.
 
 **TypeScript**
 
-<a href="https://github.com/alexchaudhary/sewalink">→ View Project</a>
+<a href="https://github.com/alexchaudhary/sewalink">
+→ View Project
+</a>
 
 </td>
+
 </tr>
 
 <tr>
+
 <td width="50%">
 
 ### ⚡ SaaS Starter
 
-SaaS starter exploring scalable event-driven architecture and asynchronous communication.
+A SaaS starter exploring scalable event-driven architecture and asynchronous communication.
 
 **TypeScript · Event-Driven Architecture**
 
-<a href="https://github.com/alexchaudhary/saas-starter-app">→ View Project</a>
+<a href="https://github.com/alexchaudhary/saas-starter-app">
+→ View Project
+</a>
 
 </td>
+
 <td width="50%">
 
 ### 🔗 Government Tender Blockchain
 
-Blockchain-based approach to transparent and secure government tender allocation.
+A blockchain-based approach to transparent and secure government tender allocation.
 
 **TypeScript · Blockchain**
 
-<a href="https://github.com/alexchaudhary/govt-tender-allocation-blockchain">→ View Project</a>
+<a href="https://github.com/alexchaudhary/govt-tender-allocation-blockchain">
+→ View Project
+</a>
 
 </td>
+
 </tr>
 </table>
 
@@ -165,7 +184,9 @@ Good software should not only work — it should be **easy to understand, mainta
 
 ## 🤝 Let's Connect
 
-<a href="https://github.com/alexchaudhary"><img src="https://img.shields.io/badge/GitHub-Alex%20Chaudhary-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://github.com/alexchaudhary">
+<img src="https://img.shields.io/badge/GitHub-Alex%20Chaudhary-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
 <br/><br/>
 
