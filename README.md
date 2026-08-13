@@ -104,27 +104,7 @@ A blockchain-based approach to transparent and secure government tender allocati
 
 ---
 
-# 📊 GitHub Statistics
 
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=alexchaudhary&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" height="170"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=alexchaudhary&layout=compact&hide_border=true&theme=transparent" height="170"/>
-
-</div>
-
----
-
-# 🔥 Contribution Streak
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=alexchaudhary&theme=transparent&hide_border=true"/>
-
-</div>
-
----
 
 # 📈 Contribution Activity
 
